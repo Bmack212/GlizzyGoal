@@ -1,0 +1,47 @@
+[debug] [2026-07-03T17:35:40.782Z] ----------------------------------------------------------------------
+[debug] [2026-07-03T17:35:40.784Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\brand\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js login:ci
+[debug] [2026-07-03T17:35:40.784Z] CLI Version:   15.22.4
+[debug] [2026-07-03T17:35:40.784Z] Platform:      win32
+[debug] [2026-07-03T17:35:40.784Z] Node Version:  v24.17.0
+[debug] [2026-07-03T17:35:40.785Z] Detected Agent: unknown
+[debug] [2026-07-03T17:35:40.785Z] Time:          Fri Jul 03 2026 13:35:40 GMT-0400 (Eastern Daylight Time)
+[debug] [2026-07-03T17:35:40.785Z] ----------------------------------------------------------------------
+[debug] 
+[warn] !  Authenticating with a `login:ci` token is deprecated and will be removed in a future major version of `firebase-tools`. Instead, use a service account key with `GOOGLE_APPLICATION_CREDENTIALS`: https://cloud.google.com/docs/authentication/getting-started 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://accounts.google.com/o/oauth2/auth?client_id=563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com&scope=email%20openid%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloudplatformprojects.readonly%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Ffirebase%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloud-platform&response_type=code&state=478978685&redirect_uri=http%3A%2F%2Flocalhost%3A9005
+[info] 
+[info] Waiting for authentication...
+[debug] [2026-07-03T17:35:45.731Z] >>> [apiv2][query] POST https://accounts.google.com/o/oauth2/token [none]
+[debug] [2026-07-03T17:35:45.731Z] >>> [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
+[debug] [2026-07-03T17:35:45.938Z] *** [apiv2] retrying https://accounts.google.com/o/oauth2/token without keep-alive after a premature close error
+[debug] [2026-07-03T17:35:46.950Z] *** [apiv2] Attempting the request again. Attempt number 2
+[debug] [2026-07-03T17:35:46.950Z] >>> [apiv2][query] POST https://accounts.google.com/o/oauth2/token [none]
+[debug] [2026-07-03T17:35:46.950Z] >>> [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
+[debug] [2026-07-03T17:35:47.094Z] <<< [apiv2][status] POST https://accounts.google.com/o/oauth2/token 400
+[debug] [2026-07-03T17:35:47.094Z] <<< [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
+[debug] [2026-07-03T17:35:47.094Z] Token Fetch Error: FirebaseError: Request to https://accounts.google.com/o/oauth2/token had HTTP Error: 400, invalid_grant
+    at responseToError (C:\Users\brand\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\brand\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:381:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-07-03T17:35:47.096Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2026-07-03T17:35:47.097Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"4c428c7a-f9cd-4914-a9c2-48eece7bd296"}
+[debug] [2026-07-03T17:35:47.334Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2026-07-03T17:35:47.334Z] <<< [apiv2][body] POST https://auth.firebase.tools/attest {"token":"6H008wectWCY98NlfMoNLBjpf_beFqWPjTEQDBwgHF0"}
+[info] 
+[info] To sign in to the Firebase CLI:
+[info] 
+[info] 1. Take note of your session ID:
+[info] 
+[info]    4C428
+[info] 
+[info] 2. Visit the URL below on any device and follow the instructions to get your code:
+[info] 
+[info]    https://auth.firebase.tools/login?code_challenge=aGYqD01HqqR3c-Q_YLEpNMrXwM3pcZFc1NJkpXVxlUw&session=4c428c7a-f9cd-4914-a9c2-48eece7bd296&attest=6H008wectWCY98NlfMoNLBjpf_beFqWPjTEQDBwgHF0
+[info] 
+[info] 3. Paste or enter the authorization code below once you have it:
+[info] 
